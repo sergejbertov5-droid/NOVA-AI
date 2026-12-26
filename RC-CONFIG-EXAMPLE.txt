@@ -1,0 +1,12 @@
+# NOVA AI Release Candidate. This file is intentionally credential-free.
+# Copy into .env in this RC folder only, or open Settings within RC.
+JARVIS_INPUT_MODE=text
+AI_PROVIDER=gemini
+GEMINI_API_KEY=
+# Local system voice, no voice API required:
+TTS_PROVIDER=system
+# Optional external voice configuration (never copy old secrets automatically):
+ELEVENLABS_API_KEY=
+ELEVENLABS_VOICE_ID=
+FISH_API_KEY=
+FISH_VOICE_ID=
